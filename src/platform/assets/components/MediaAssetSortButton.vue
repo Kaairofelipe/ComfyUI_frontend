@@ -16,7 +16,7 @@
       @show="$emit('menuOpened')"
       @hide="$emit('menuClosed')"
     >
-      <div class="flex min-w-40 flex-col gap-2 p-2">
+      <div class="flex min-w-42 flex-col gap-2 p-2">
         <slot :close="hide" />
       </div>
     </Popover>

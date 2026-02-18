@@ -100,7 +100,9 @@ const config: StorybookConfig = {
         rolldownOptions: {
           treeshake: false,
           output: {
-            keepNames: true,
+            keepNames: true
+          },
+          experimental: {
             strictExecutionOrder: true
           },
           onwarn: (warning, warn) => {
